@@ -1,3 +1,11 @@
+# lean
+* [lean4](https://github.com/leanprover/lean4)
+* [mathlib4](https://github.com/leanprover-community/mathlib4)
+* [elan](https://github.com/leanprover/elan)
+* [glean](https://github.com/alissa-tung/glean)
+* [GlimpseOfLean](https://github.com/PatrickMassot/GlimpseOfLean)
+* [openai/math](https://github.com/openai/math)
+
 # ai
 * [transformers](https://github.com/huggingface/transformers)
 * [pytorch](https://github.com/pytorch/pytorch)
