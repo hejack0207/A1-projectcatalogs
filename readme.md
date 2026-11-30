@@ -16,6 +16,20 @@
 --------
 * [opencode](https://github.com/anomalyco/opencode)
 
+# design
+* [penpot](https://github.com/penpot/penpot)
+* [penpot-ai-kit](https://github.com/penpot/penpot-ai-kit)
+* [penpot-skills](https://github.com/elhombretecla/penpot-skills)
+* [penpot-mcp](https://github.com/ar27111994/penpot-mcp)
+* [sketch-agents](https://github.com/sketch-hq/agents)
+* [sketch-document](https://github.com/sketch-hq/sketch-document)
+* [sketch-mcp-server](https://github.com/mater1996/sketch-mcp-server)
+* [Editable-Design](https://github.com/yejy53/Editable-Design)
+* [a2ui](https://github.com/a2ui-project/a2ui)
+* [AGenUI](https://github.com/AGenUI/AGenUI)
+* [slint](https://github.com/slint-ui/slint)
+* [gpui-kit](https://github.com/longbridge/gpui-kit)
+
 # iaas
 * [linux](https://github.com/torvalds/linux)
 * [systemd](https://github.com/systemd/systemd)
