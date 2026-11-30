@@ -30,6 +30,11 @@
 * [slint](https://github.com/slint-ui/slint)
 * [gpui-kit](https://github.com/longbridge/gpui-kit)
 
+# nix
+* [nix](https://github.com/NixOS/nix)
+* [fenix](https://github.com/nix-community/fenix)
+* [rust-overlay](https://github.com/oxalica/rust-overlay)
+
 # iaas
 * [linux](https://github.com/torvalds/linux)
 * [systemd](https://github.com/systemd/systemd)
