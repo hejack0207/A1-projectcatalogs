@@ -9,6 +9,7 @@
 * [cmder](https://github.com/cmderdev/cmder)
 * [clink](https://github.com/mridgers/clink)
 * [clink-completions:lua](https://github.com/vladimir-kotikov/clink-completions)
+* [winpty](https://github.com/rprichard/winpty)
 
 # msys2
 * [msys2.github.io](https://github.com/msys2/msys2.github.io)
@@ -25,6 +26,8 @@
 # automation
 * [autohotkey_l](https://github.com/Lexikos/AutoHotkey_L)
 * [awesome-autoit](https://github.com/J2TEAM/awesome-AutoIt)
+* [Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
+* [HotkeylessAHK-mcp-skill](https://github.com/tim0-12432/HotkeylessAHK-mcp-skill)
 
 # package manager
 * [scoop](https://github.com/lukesampson/scoop)
@@ -34,9 +37,14 @@
 # tools
 * [wclip](https://github.com/ivartj/wclip)
 * [SwitchHosts](https://github.com/oldj/SwitchHosts)
+* [lsof](https://github.com/UMU618/lsof)
+
+# python
+* [pywin32](https://github.com/mhammond/pywin32)
 
 # wsl
 * [awesome-wsl](https://github.com/sirredbeard/Awesome-WSL)
+* [reactos](https://github.com/reactos/reactos)
 
 # docker
 * [docker-toolbox](https://github.com/docker/toolbox)
