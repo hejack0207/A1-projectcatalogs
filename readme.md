@@ -73,6 +73,15 @@
 * [fenix](https://github.com/nix-community/fenix)
 * [rust-overlay](https://github.com/oxalica/rust-overlay)
 
+# 3d-design
+* [solidcraft](https://github.com/tangency-labs/solidcraft)
+* [sand3d](https://github.com/Sandflow-ai/sand3d)
+* [text-to-cad](https://github.com/earthtojake/text-to-cad)
+* [Matrix-3D](https://github.com/SkyworkAI/Matrix-3D)
+* [img2threejs](https://github.com/img2threejs/img2threejs)
+* [spark](https://github.com/sparkjsdev/spark)
+* [cubic](https://github.com/hejack0207/cubic)
+
 # iaas
 * [linux](https://github.com/torvalds/linux)
 * [systemd](https://github.com/systemd/systemd)
