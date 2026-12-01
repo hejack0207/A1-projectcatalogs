@@ -16,6 +16,44 @@
 --------
 * [opencode](https://github.com/anomalyco/opencode)
 
+## skills official
+* [anthropic-skills](https://github.com/anthropics/skills)
+* [claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
+* [minimax-skills](https://github.com/MiniMax-AI/skills)
+* [vercel-skills](https://github.com/vercel-labs/skills)
+* [openskills](https://github.com/numman-ali/openskills)
+
+## skills awesome
+* [awesome-agent-skills:volt](https://github.com/VoltAgent/awesome-agent-skills)
+* [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)
+* [awesome-agent-skills:libukai](https://github.com/libukai/awesome-agent-skills)
+* [awesome-agent-skills:heilcheng](https://github.com/heilcheng/awesome-agent-skills)
+* [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
+* [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)
+
+## skills pack
+* [agents:wshobson](https://github.com/wshobson/agents)
+* [agent-skills](https://github.com/addyosmani/agent-skills)
+* [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
+* [ghidrasql-skills](https://github.com/0xeb/ghidrasql-skills)
+* [ghidra-rpc](https://github.com/cellebrite-labs/ghidra-rpc)
+* [radare2-skills](https://github.com/radareorg/radare2-skills)
+* [claw-esp-expert](https://github.com/MoveCall/claw-esp-expert)
+* [archify](https://github.com/tt-a1i/archify)
+* [erd-designer](https://github.com/kajitiluna/erd-designer)
+* [diagram-design](https://github.com/cathrynlavery/diagram-design)
+* [graphify](https://github.com/Graphify-Labs/graphify)
+* [rust-anything](https://github.com/erkamyaman/rust-anything)
+* [planning-with-files](https://github.com/OthmanAdi/planning-with-files)
+* [HotkeylessAHK-mcp-skill](https://github.com/tim0-12432/HotkeylessAHK-mcp-skill)
+* [OperitSkillMarket](https://github.com/AAswordman/OperitSkillMarket)
+
+## skills platform
+* [refly](https://github.com/refly-ai/refly)
+* [clawhub](https://github.com/openclaw/clawhub)
+* [evolver](https://github.com/EvoMap/evolver)
+* [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)
+
 # design
 * [penpot](https://github.com/penpot/penpot)
 * [penpot-ai-kit](https://github.com/penpot/penpot-ai-kit)
