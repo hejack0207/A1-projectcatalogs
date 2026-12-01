@@ -4,6 +4,9 @@
 * [efibootmgr](https://github.com/rhboot/efibootmgr)
 * [refind](https://github.com/tianon/refind)
 
+# init
+* [systemd](https://github.com/systemd/systemd)
+
 # sys tool
 * [tsar](https://github.com/alibaba/tsar)
 * [dstat:py](https://github.com/dstat-real/dstat)

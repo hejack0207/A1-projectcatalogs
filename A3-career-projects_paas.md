@@ -52,6 +52,7 @@
 * [kafka-tools:py](https://github.com/linkedin/kafka-tools)
 * [rabbitmq:elang](https://github.com/rabbitmq/rabbitmq-server)
 * [rabbitmq-tutorials](https://github.com/rabbitmq/rabbitmq-tutorials)
+* [rabbitmq-website](https://github.com/rabbitmq/rabbitmq-website)
 * [pulsar:java](https://github.com/apache/pulsar)
 
 # file system
@@ -69,7 +70,7 @@
 * [redis](https://github.com/redis/redis)
 * [redis-doc](https://github.com/redis/redis-doc)
 * [etcd:go](https://github.com/etcd-io/etcd)
-* [etcd-websiet:go](https://github.com/etcd-io/website)
+* [etcd-website:go](https://github.com/etcd-io/website)
 
 # platform
 * [openjdk-jdk11](https://github.com/AdoptOpenJDK/openjdk-jdk11)
