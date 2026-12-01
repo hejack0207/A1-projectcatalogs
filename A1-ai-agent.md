@@ -3,10 +3,29 @@
 * [agents.md](https://github.com/agentsmd/agents.md)
 
 ## harness
+### general
 * [openharness](https://github.com/HKUDS/OpenHarness)
 * [deer-flow](https://github.com/bytedance/deer-flow)
 * [aipyapp](https://github.com/knownsec/aipyapp)
 * [autoresearch](https://github.com/karpathy/autoresearch)
+* [little-coder](https://github.com/itayinbarr/little-coder)
+* [lobehub](https://github.com/lobehub/lobehub)
+* [ragflow](https://github.com/infiniflow/ragflow)
+* [harness2](https://github.com/google-research/harness2)
+
+### dsh
+* [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+* [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)
+* [ds-harness-remote](https://github.com/liguobao/ds-harness-remote)
+
+### dsh tui
+* [dsh-tianshu-tui](https://github.com/huiliyi37/dsh-tianshu-tui)
+* [dsh-tui](https://github.com/nexlineai/dsh-tui)
+* [dsh-tui-pi](https://github.com/fan56/dsh-tui-pi)
+
+### dsh list
+* [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness)
+* [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
 
 ## openclaw
 * [hermes-agent](https://github.com/NousResearch/hermes-agent)
