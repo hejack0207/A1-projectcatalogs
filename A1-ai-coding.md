@@ -69,13 +69,29 @@
 * [apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server)
 * [esp-mcp](https://github.com/horw/esp-mcp)
 
-### reverse engineering
-* [radare2-mcp](https://github.com/radareorg/radare2-mcp)
+### docs
+* [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server)
+
+# reverse engineering
+## ghidra
+* [ghidra](https://github.com/NationalSecurityAgency/ghidra)
+* [ghidrasql](https://github.com/0xeb/ghidrasql)
+* [ghidra-cli](https://github.com/akiselev/ghidra-cli)
+* [GhidraMCP](https://github.com/LaurieWired/GhidraMCP)
+* [awesome-ghidra](https://github.com/AllsafeCyberSecurity/awesome-ghidra)
 * [pyghidra-mcp](https://github.com/clearbluejar/pyghidra-mcp)
+
+## rizin
+* [rizin](https://github.com/rizinorg/rizin)
+* [cutter](https://github.com/rizinorg/cutter)
+* [radare2-mcp](https://github.com/radareorg/radare2-mcp)
+
+## agent
 * [Integuru](https://github.com/Integuru-AI/Integuru)
 * [decyx](https://github.com/philsajdak/decyx)
 * [kernagent](https://github.com/Karib0u/kernagent)
 * [Reversecore_MCP](https://github.com/sjkim1127/Reversecore_MCP)
 
-### docs
-* [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server)
+## tool
+* [LLM4Decompile](https://github.com/albertan017/LLM4Decompile)
+* [hexcurse](https://github.com/LonnyGomes/hexcurse)
