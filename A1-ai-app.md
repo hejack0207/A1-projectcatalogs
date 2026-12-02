@@ -2,15 +2,35 @@
 * [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
 # rag
+## survey
 * [RAG-Survey](https://github.com/hymie122/RAG-Survey)
 * [Awesome-LLM-RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)
 * [Awesome-LLM-RAG-Application](https://github.com/lizhe2004/Awesome-LLM-RAG-Application)
 * [Awesome-RAG](https://github.com/lucifertrj/Awesome-RAG)
---------------------
-* [anthing-llm](https://github.com/Mintplex-Labs/anything-llm)
+
+## core
+* [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG)
+* [SAG](https://github.com/Zleap-AI/SAG)
+* [sentence-transformers](https://github.com/huggingface/sentence-transformers)
+* [auto-ontology](https://github.com/NVIDIA/auto-ontology)
+
+## store
 * [qdrant](https://github.com/qdrant/qdrant)
+* [qdrant-client](https://github.com/qdrant/qdrant-client)
+* [chroma](https://github.com/chroma-core/chroma)
+* [zvec](https://github.com/alibaba/zvec)
+* [helix-db](https://github.com/HelixDB/helix-db)
+
+## memory
+* [mem0](https://github.com/mem0ai/mem0)
+* [claude-mem](https://github.com/thedotmack/claude-mem)
+* [mempalace](https://github.com/MemPalace/mempalace)
+
+## app
+* [anthing-llm](https://github.com/Mintplex-Labs/anything-llm)
 * [vanna](https://github.com/vanna-ai/vanna)
 * [ragflow](https://github.com/infiniflow/ragflow)
+* [DeepTutor](https://github.com/HKUDS/DeepTutor)
 
 # voice helper
 * [vibevoice](https://github.com/microsoft/VibeVoice)
