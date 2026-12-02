@@ -54,7 +54,17 @@
 * [evolver](https://github.com/EvoMap/evolver)
 * [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)
 
-# design
+# req-ana
+* [isabelle](https://github.com/isabelle-prover/mirror-isabelle)
+* [rocq](https://github.com/rocq-prover/rocq)
+* [alloy](https://github.com/AlloyTools/org.alloytools.alloy)
+* [models:alloy](https://github.com/AlloyTools/models)
+* [HAMSTERS-Alloy](https://github.com/nmacedo/HAMSTERS-Alloy)
+* [mcp-server-alloy](https://github.com/awwaiid/mcp-server-alloy)
+* [futex-tla](https://github.com/lorin/futex-tla)
+* [alire](https://github.com/alire-project/alire)
+
+# ui-design
 * [penpot](https://github.com/penpot/penpot)
 * [penpot-ai-kit](https://github.com/penpot/penpot-ai-kit)
 * [penpot-skills](https://github.com/elhombretecla/penpot-skills)
