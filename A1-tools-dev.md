@@ -20,6 +20,7 @@
 * [delta:rs](https://github.com/dandavison/delta)
 * [gitui:rs](https://github.com/extrawurst/gitui)
 * [gitoxide:rs](https://github.com/Byron/gitoxide)
+* [difftastic:rs](https://github.com/Wilfred/difftastic)
 
 # editor
 * [helix](https://github.com/helix-editor/helix)
@@ -31,8 +32,15 @@
 * [emacs](https://github.com/emacs-mirror/emacs)
 * [spacemacs](https://github.com/syl20bnr/spacemacs)
 * [gnatstudio](https://github.com/AdaCore/gnatstudio)
+* [openidea](https://github.com/l0ng-ai/openidea)
+* [qnvim](https://github.com/sassanh/qnvim)
 * [zed-lua](https://github.com/zed-extensions/lua)
 * [zed-kotlin](https://github.com/zed-extensions/kotlin)
+* [zed-extensions](https://github.com/zed-industries/extensions)
+* [zed-ruby](https://github.com/zed-extensions/ruby)
+* [zed-dockerfile](https://github.com/zed-extensions/dockerfile)
+* [zed-bash](https://github.com/zed-extensions/bash)
+* [lapce-clangd](https://github.com/panekj/lapce-cpp-clangd)
 
 ## editor vim
 * [neovim](https://github.com/neovim/neovim)
@@ -41,6 +49,11 @@
 * [volt](https://github.com/vim-volt/volt)
 * [denops.vim](https://github.com/vim-denops/denops.vim)
 * [ddc.vim](https://github.com/Shougo/ddc.vim)
+* [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
+* [nvim-oxi](https://github.com/noib3/nvim-oxi)
+* [vim-gitgutter](https://github.com/airblade/vim-gitgutter)
+* [jieba.vim](https://github.com/kkew3/jieba.vim)
+* [jieba_nvim](https://github.com/cathaysia/jieba_nvim)
 
 # debugger
 * [drgn](https://github.com/osandov/drgn)
@@ -92,3 +105,18 @@
 * [metals](https://github.com/scalameta/metals)
 * [crystalline](https://github.com/elbywan/crystalline)
 * [ameba-ls](https://github.com/crystal-ameba/ameba-ls)
+* [python-lsp-server](https://github.com/python-lsp/python-lsp-server)
+* [bash-language-server](https://github.com/bash-lsp/bash-language-server)
+* [docker-language-server](https://github.com/docker/docker-language-server)
+* [ruby-lsp](https://github.com/Shopify/ruby-lsp)
+* [cmake-language-server](https://github.com/regen100/cmake-language-server)
+* [neocmakelsp](https://github.com/neocmakelsp/neocmakelsp)
+* [jsonnet-language-server](https://github.com/grafana/jsonnet-language-server)
+
+# formatter
+* [ruff](https://github.com/astral-sh/ruff)
+* [taplo](https://github.com/tamasfe/taplo)
+
+# tree-sitter
+* [tree-sitter-zsh](https://github.com/tree-sitter-grammars/tree-sitter-zsh)
+* [tree-sitter-xpath](https://github.com/eyelidlessness/tree-sitter-xpath)
