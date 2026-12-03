@@ -22,6 +22,13 @@
 * [gitoxide:rs](https://github.com/Byron/gitoxide)
 * [difftastic:rs](https://github.com/Wilfred/difftastic)
 
+# database
+## graph
+* [oxigraph:rs](https://github.com/oxigraph/oxigraph)
+* [gel:py](https://github.com/geldata/gel)
+* [protege:java](https://github.com/protegeproject/protege)
+* [qagnn:py](https://github.com/michiyasunaga/qagnn)
+
 # editor
 * [helix](https://github.com/helix-editor/helix)
 * [zed](https://github.com/zed-industries/zed)
