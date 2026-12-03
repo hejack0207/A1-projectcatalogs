@@ -3,6 +3,7 @@
 * [Awesome-LLMs-on-device](https://github.com/NexaAI/Awesome-LLMs-on-device)
 * [Strata](https://github.com/Niko1221/Strata)
 * [FreeToken](https://github.com/FlashML-org/FreeToken)
+* [magnitude](https://github.com/magnitudedev/magnitude)
 
 ### rust
 * [mistral.rs](https://github.com/EricLBuehler/mistral.rs)
@@ -15,12 +16,14 @@
 * [Tengine](https://github.com/OAID/Tengine)
 * [BitNet](https://github.com/microsoft/BitNet)
 * [colibri](https://github.com/JustVugg/colibri)
+* [TRiP](https://github.com/carlovalenti/TRiP)
 
 ### python
 * [sglang](https://github.com/sgl-project/sglang)
 * [mini-sglang](https://github.com/sgl-project/mini-sglang)
 * [vllm](https://github.com/vllm-project/vllm)
 * [vllm-omni](https://github.com/vllm-project/vllm-omni)
+* [vllm-mlu](https://github.com/Cambricon/vllm-mlu)
 * [ktransformers](https://github.com/kvcache-ai/ktransformers)
 * [lmdeploy](https://github.com/InternLM/lmdeploy)
 * [mlc-llm](https://github.com/mlc-ai/mlc-llm)
@@ -133,12 +136,16 @@
 * [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model)
 * [NitroGen](https://github.com/MineDojo/NitroGen)
 * [lingbot-vla](https://github.com/Robbyant/lingbot-vla)
+* [le-wm](https://github.com/lucas-maes/le-wm)
+* [HY-Embodied](https://github.com/Tencent-Hunyuan/HY-Embodied)
+* [agibot_x1_infer](https://github.com/AgibotTech/agibot_x1_infer)
 
 ## autodrive
 * [alpasim](https://github.com/NVlabs/alpasim)
 
 ## auto
 * [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM)
+* [fara](https://github.com/microsoft/fara)
 
 ## structural
 * [LimiX](https://github.com/limix-ldm/LimiX)
