@@ -21,6 +21,7 @@
 * [OpenHands](https://github.com/OpenHands/OpenHands)
 * [devika](https://github.com/stitionai/devika)
 * [OpenDevin](https://github.com/OpenDevin/OpenDevin)
+* [Codewhale](https://github.com/codewhale-hq/Codewhale)
 
 # coding extensions
 * [claude-mem](https://github.com/thedotmack/claude-mem)

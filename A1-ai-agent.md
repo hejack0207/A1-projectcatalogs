@@ -12,6 +12,7 @@
 * [lobehub](https://github.com/lobehub/lobehub)
 * [ragflow](https://github.com/infiniflow/ragflow)
 * [harness2](https://github.com/google-research/harness2)
+* [pi](https://github.com/earendil-works/pi)
 
 ### dsh
 * [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
@@ -43,3 +44,11 @@
 
 ## framework
 * [qwen-agent](https://github.com/QwenLM/Qwen-Agent)
+* [langgraph](https://github.com/langchain-ai/langgraph)
+
+## gui
+* [MAI-UI](https://github.com/Tongyi-MAI/MAI-UI)
+* [Qwen-UI-Agent](https://github.com/Tongyi-MAI/Qwen-UI-Agent)
+
+## browser
+* [lmnr-index](https://github.com/lmnr-ai/index)

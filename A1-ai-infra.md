@@ -1,9 +1,12 @@
 # infra
 ## inference engine
 * [Awesome-LLMs-on-device](https://github.com/NexaAI/Awesome-LLMs-on-device)
+* [Strata](https://github.com/Niko1221/Strata)
+* [FreeToken](https://github.com/FlashML-org/FreeToken)
 
 ### rust
 * [mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+* [shimmy](https://github.com/Michael-A-Kuykendall/shimmy)
 
 ### cpp
 * [llama.cpp](https://github.com/ggerganov/llama.cpp)
@@ -11,6 +14,7 @@
 * [Paddle-Lite](https://github.com/PaddlePaddle/Paddle-Lite)
 * [Tengine](https://github.com/OAID/Tengine)
 * [BitNet](https://github.com/microsoft/BitNet)
+* [colibri](https://github.com/JustVugg/colibri)
 
 ### python
 * [sglang](https://github.com/sgl-project/sglang)
@@ -21,6 +25,7 @@
 * [lmdeploy](https://github.com/InternLM/lmdeploy)
 * [mlc-llm](https://github.com/mlc-ai/mlc-llm)
 * [airllm](https://github.com/lyogavin/airllm)
+* [nano-vllm](https://github.com/GeeeekExplorer/nano-vllm)
 
 ### golang
 * [ollama](https://github.com/ollama/ollama)
@@ -39,6 +44,7 @@
 * [chatbox](https://github.com/Bin-Huang/chatbox)
 * [text-generation-webui](https://github.com/oobabooga/text-generation-webui)
 * [LibreChat](https://github.com/danny-avila/LibreChat)
+* [moly-ai](https://github.com/moly-ai/moly-ai)
 
 ## train engine
 * [llm.c](https://github.com/karpathy/llm.c)
@@ -49,6 +55,8 @@
 ## Tools
 * [Eurus](https://github.com/OpenBMB/Eurus)
 * [llama-swap](https://github.com/mostlygeek/llama-swap)
+* [ggify](https://github.com/akx/ggify)
+* [rtk](https://github.com/rtk-ai/rtk)
 
 # model
 * [open-llms](https://github.com/eugeneyan/open-llms)
@@ -66,6 +74,8 @@
 * [Yi](https://github.com/01-ai/Yi)
 * [llama3](https://github.com/meta-llama/llama3)
 * [Llama3-Chinese-Chat](https://github.com/Shenzhi-Wang/Llama3-Chinese-Chat)
+* [Qwen3](https://github.com/QwenLM/Qwen3)
+* [MiMo-V2-Flash](https://github.com/XiaomiMiMo/MiMo-V2-Flash)
 
 ## vision
 * [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL)
@@ -80,6 +90,7 @@
 * [CogVLM2](https://github.com/THUDM/CogVLM2)
 * [MGM](https://github.com/dvlab-research/MGM)
 * [XVERSE-V-13b](https://github.com/xverse-ai/XVERSE-V-13b)
+* [JoyAI-Image](https://github.com/jd-opensource/JoyAI-Image)
 
 ## reason
 * [deepseek-R1](https://github.com/deepseek-ai/DeepSeek-R1)
@@ -101,6 +112,8 @@
 * [Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio)
 * [SenseVoice](https://github.com/FunAudioLLM/SenseVoice)
 * [TeleSpeech-ASR](https://github.com/Tele-AI/TeleSpeech-ASR)
+* [VoxCPM](https://github.com/OpenBMB/VoxCPM)
+* [mini-omni](https://github.com/gpt-omni/mini-omni)
 
 ## text to image
 * [LongCat-Image](https://github.com/meituan-longcat/LongCat-Image)
@@ -118,6 +131,8 @@
 * [cwm](https://github.com/facebookresearch/cwm)
 * [Awesome-World-Models](https://github.com/knightnemo/Awesome-World-Models)
 * [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model)
+* [NitroGen](https://github.com/MineDojo/NitroGen)
+* [lingbot-vla](https://github.com/Robbyant/lingbot-vla)
 
 ## autodrive
 * [alpasim](https://github.com/NVlabs/alpasim)
@@ -131,6 +146,9 @@
 ## medical
 * [meditron](https://github.com/epfLLM/meditron)
 * [Bunny](https://github.com/BAAI-DCAI/Bunny)
+
+## diffusion
+* [LLaDA2.X](https://github.com/inclusionAI/LLaDA2.X)
 
 # framework
 * [langchain-docs](https://github.com/langchain-ai/docs)
@@ -149,6 +167,7 @@
 * [pytorch](https://github.com/pytorch/pytorch)
 * [tensorrt-llm](https://github.com/NVIDIA/TensorRT-LLM)
 * [ggml](https://github.com/ggml-org/ggml)
+* [diffusers](https://github.com/huggingface/diffusers)
 
 ## algorithm
 * [flash-attention](https://github.com/Dao-AILab/flash-attention)
@@ -157,6 +176,11 @@
 * [ImageBind](https://github.com/facebookresearch/ImageBind)
 * [circuit_sparsity](https://github.com/openai/circuit_sparsity)
 * [C3-Context-Cascade-Compression](https://github.com/liufanfanlff/C3-Context-Cascade-Compression)
+* [FlashMLA](https://github.com/deepseek-ai/FlashMLA)
+* [AngelSlim](https://github.com/Tencent/AngelSlim)
+* [Engram](https://github.com/deepseek-ai/Engram)
+* [EasySteer](https://github.com/ZJU-REAL/EasySteer)
+* [OpenMythos](https://github.com/kyegomez/OpenMythos)
 
 ## reinforcement learning
 * [tianshou](https://github.com/thu-ml/tianshou)
@@ -169,6 +193,8 @@
 * [llama-cpp-python](https://github.com/abetlen/llama-cpp-python)
 * [mcp-python-sdk](https://github.com/modelcontextprotocol/python-sdk)
 * [llm-functions](https://github.com/sigoden/llm-functions)
+* [forge](https://github.com/antoinezambelli/forge)
+* [Qwen-Cookbook](https://github.com/QwenLM/Qwen-Cookbook)
 
 ### js
 * [ollama-js](https://github.com/ollama/ollama-js)
@@ -190,6 +216,7 @@
 * [ColossalAI](https://github.com/hpcaitech/ColossalAI)
 * [Hetu](https://github.com/Hsword/Hetu)
 * [paddlepaddle](https://github.com/PaddlePaddle/Paddle)
+* [Generative_Deep_Learning_2nd_Edition](https://github.com/davidADSP/Generative_Deep_Learning_2nd_Edition)
 
 # dataset
 * [datasets](https://github.com/huggingface/datasets)

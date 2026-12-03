@@ -54,6 +54,7 @@
 * [deepseekocr-img2txt](https://github.com/hejack0207/deepSeek-ocr-docker-compose)
 * [deepseekocr-pfd2md](https://github.com/doppey123/DeekSeek-OCR---Dockerized-API)
 * [DeepSeek-OCR-SDK](https://github.com/BukeLy/DeepSeek-OCR-SDK)
+* [DeepSeek-OCR-Web](https://github.com/fufankeji/DeepSeek-OCR-Web)
 
 ## models
 * [Deepseek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2)
@@ -68,6 +69,9 @@
 * [MinerU](https://github.com/opendatalab/MinerU)
 * [EasyOCR](https://github.com/JaidedAI/EasyOCR)
 * [RapidOCR](https://github.com/RapidAI/RapidOCR)
+* [marker](https://github.com/datalab-to/marker)
+* [chandra](https://github.com/datalab-to/chandra)
+* [llm_aided_ocr](https://github.com/Dicklesworthstone/llm_aided_ocr)
 
 # face
 * [deepface](https://github.com/serengil/deepface)
