@@ -91,6 +91,7 @@
 ## interop
 * [pyo3](https://github.com/PyO3/pyo3)
 * [napi-rs](https://github.com/napi-rs/napi-rs)
+* [jpype](https://github.com/jpype-project/jpype)
 
 ## runtime
 * [pyscript](https://github.com/pyscript/pyscript)
@@ -119,10 +120,22 @@
 * [cmake-language-server](https://github.com/regen100/cmake-language-server)
 * [neocmakelsp](https://github.com/neocmakelsp/neocmakelsp)
 * [jsonnet-language-server](https://github.com/grafana/jsonnet-language-server)
+* [ty:rs](https://github.com/astral-sh/ty)
 
 # formatter
 * [ruff](https://github.com/astral-sh/ruff)
 * [taplo](https://github.com/tamasfe/taplo)
+
+# package manager
+* [conda](https://github.com/conda/conda)
+* [mamba](https://github.com/mamba-org/mamba)
+* [spack](https://github.com/spack/spack)
+
+# tui framework
+* [textual](https://github.com/Textualize/textual)
+
+# network tool
+* [mitmproxy](https://github.com/mitmproxy/mitmproxy)
 
 # tree-sitter
 * [tree-sitter-zsh](https://github.com/tree-sitter-grammars/tree-sitter-zsh)
