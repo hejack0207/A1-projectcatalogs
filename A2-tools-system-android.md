@@ -52,6 +52,10 @@
 * [ai-mobile-reverse-skills](https://github.com/Fausto-404/ai-mobile-reverse-skills) - Six-stage APK analysis orchestration skill (JADX / Burp / IDA MCP).
 * [rea](https://github.com/morluto/rea) - Reverse-engineering agent skills, from app behavior down to native binaries and DEX.
 
+## framework
+* [flet](https://github.com/flet-dev/flet) - Build realtime web, mobile and desktop apps in Python only, shipping native Android APKs via Flutter.
+* [tauri](https://github.com/tauri-apps/tauri) - Build small, fast, secure desktop and mobile apps with a web frontend (Tauri v2 targets Android and iOS).
+
 # system
 * [qemu-android-x86-runner](https://github.com/rexim/qemu-android-x86-runner) - Quick start on how to run Android x86 in QEMU.
 * [waydroid](https://github.com/waydroid/waydroid) - Run the full Android system as a Wayland container on Linux.
