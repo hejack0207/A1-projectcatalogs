@@ -94,6 +94,11 @@
 * [scryer-prolog:rs](https://github.com/mthom/scryer-prolog)
 * [chalk:rs](https://github.com/rust-lang/chalk)
 
+## ada
+* [gnat-llvm](https://github.com/AdaCore/gnat-llvm)
+* [gnatstudio](https://github.com/AdaCore/gnatstudio)
+* [alire](https://github.com/alire-project/alire)
+
 ## interop
 * [pyo3](https://github.com/PyO3/pyo3)
 * [napi-rs](https://github.com/napi-rs/napi-rs)
