@@ -88,6 +88,11 @@
 * [tsrs](https://github.com/oxc-project/tsrs)
 * [d2](https://github.com/d2lang/d2)
 * [scade-apitools](https://github.com/ansys/scade-apitools)
+* [gprolog:c](https://github.com/didoudiaz/gprolog)
+* [prolog:hs](https://github.com/Erdwolf/prolog)
+* [golog:go](https://github.com/mndrix/golog)
+* [scryer-prolog:rs](https://github.com/mthom/scryer-prolog)
+* [chalk:rs](https://github.com/rust-lang/chalk)
 
 ## interop
 * [pyo3](https://github.com/PyO3/pyo3)
