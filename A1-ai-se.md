@@ -38,6 +38,7 @@
 
 ## server
 * [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
+* [A2A](https://github.com/a2aproject/A2A)
 
 ### coding ana
 * [mcp-language-server](https://github.com/isaacphi/mcp-language-server)
@@ -62,6 +63,8 @@
 * [mcp](https://github.com/BrowserMCP/mcp)
 * [mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)
 * [skyvern](https://github.com/Skyvern-AI/skyvern)
+* [MiniMax-MCP](https://github.com/MiniMax-AI/MiniMax-MCP)
+* [MiniMax-Coding-Plan-MCP](https://github.com/MiniMax-AI/MiniMax-Coding-Plan-MCP)
 
 ### tools
 * [litellm](https://github.com/BerriAI/litellm)
@@ -69,6 +72,9 @@
 * [droidmind](https://github.com/hyperb1iss/droidmind)
 * [apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server)
 * [esp-mcp](https://github.com/horw/esp-mcp)
+* [forma:rs](https://github.com/wrong-nebula/forma)
+* [PyMCPAutoGUI](https://github.com/kitfactory/PyMCPAutoGUI)
+* [HermesOffice](https://github.com/criptogus/HermesOffice)
 
 ### docs
 * [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server)
