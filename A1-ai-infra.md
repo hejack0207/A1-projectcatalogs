@@ -147,6 +147,7 @@
 * [le-wm](https://github.com/lucas-maes/le-wm)
 * [HY-Embodied](https://github.com/Tencent-Hunyuan/HY-Embodied)
 * [agibot_x1_infer](https://github.com/AgibotTech/agibot_x1_infer)
+* [agibot_x1_train](https://github.com/AgibotTech/agibot_x1_train)
 
 ## autodrive
 * [alpasim](https://github.com/NVlabs/alpasim)
@@ -202,6 +203,10 @@
 ## reinforcement learning
 * [tianshou](https://github.com/thu-ml/tianshou)
 * [openevolve](https://github.com/algorithmicsuperintelligence/openevolve)
+* [OpenTinker](https://github.com/open-tinker/OpenTinker)
+* [stable-baselines3](https://github.com/DLR-RM/stable-baselines3)
+* [TDM-R1](https://github.com/Luo-Yihong/TDM-R1)
+* [bullet3](https://github.com/bulletphysics/bullet3)
 
 ## client library
 * [ollama-python](https://github.com/ollama/ollama-python)
