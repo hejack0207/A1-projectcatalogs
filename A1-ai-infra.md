@@ -185,6 +185,8 @@
 * [tensorrt-llm](https://github.com/NVIDIA/TensorRT-LLM)
 * [ggml](https://github.com/ggml-org/ggml)
 * [candle](https://github.com/huggingface/candle)
+* [audio](https://github.com/pytorch/audio)
+* [torch_musa](https://github.com/MooreThreads/torch_musa)
 * [diffusers](https://github.com/huggingface/diffusers)
 
 ## algorithm
@@ -222,9 +224,16 @@
 ### js
 * [ollama-js](https://github.com/ollama/ollama-js)
 
+## docs
+* [pytorch-tutorials](https://github.com/pytorch/tutorials)
+* [cppdocs](https://github.com/pytorch/cppdocs)
+
 ## utils
 * [modelscope](https://github.com/modelscope/modelscope)
 * [llm-transparency-tool](https://github.com/facebookresearch/llm-transparency-tool)
+* [ImageCaptioning.pytorch](https://github.com/deep-learning-with-pytorch/ImageCaptioning.pytorch)
+* [BERT-pytorch](https://github.com/codertimo/BERT-pytorch)
+* [dasheng](https://github.com/XiaoMi/dasheng)
 
 ## gpt
 * [nanochat](https://github.com/karpathy/nanochat)
