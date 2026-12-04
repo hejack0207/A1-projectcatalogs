@@ -10,6 +10,9 @@
 * [clink](https://github.com/mridgers/clink)
 * [clink-completions:lua](https://github.com/vladimir-kotikov/clink-completions)
 * [winpty](https://github.com/rprichard/winpty)
+* [WindTerm](https://github.com/kingToolbox/WindTerm)
+* [FLTerm](https://github.com/yongchaofan/FLTerm)
+* [rmux:rs](https://github.com/Helvesec/rmux)
 
 # msys2
 * [msys2.github.io](https://github.com/msys2/msys2.github.io)
