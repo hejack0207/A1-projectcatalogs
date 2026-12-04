@@ -149,6 +149,13 @@
 * [HY-Embodied](https://github.com/Tencent-Hunyuan/HY-Embodied)
 * [agibot_x1_infer](https://github.com/AgibotTech/agibot_x1_infer)
 * [agibot_x1_train](https://github.com/AgibotTech/agibot_x1_train)
+* [LWM](https://github.com/LargeWorldModel/LWM)
+* [gca](https://github.com/gca-spatial-reasoning/gca)
+* [SpatialBot](https://github.com/BAAI-DCAI/SpatialBot)
+* [RynnBrain](https://github.com/alibaba-damo-academy/RynnBrain)
+* [genie_sim](https://github.com/AgibotTech/genie_sim)
+* [WorldArena](https://github.com/tsinghua-fib-lab/WorldArena)
+* [RoboTracer](https://github.com/Zhoues/RoboTracer)
 
 ## autodrive
 * [alpasim](https://github.com/NVlabs/alpasim)
