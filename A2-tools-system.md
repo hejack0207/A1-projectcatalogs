@@ -15,6 +15,7 @@
 
 # hardware tool
 * [hdparm](https://github.com/Distrotech/hdparm)
+* [v4l2loopback](https://github.com/v4l2loopback/v4l2loopback)
 
 # process wrapper
 * [rlwrap](https://github.com/hanslub42/rlwrap)

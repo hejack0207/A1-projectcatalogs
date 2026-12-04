@@ -45,6 +45,7 @@
 
 # python
 * [pywin32](https://github.com/mhammond/pywin32)
+* [pywin32doc](https://github.com/wuxc/pywin32doc)
 
 # wsl
 * [awesome-wsl](https://github.com/sirredbeard/Awesome-WSL)

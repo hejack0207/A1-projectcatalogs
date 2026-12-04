@@ -204,6 +204,10 @@
 * [audio](https://github.com/pytorch/audio)
 * [torch_musa](https://github.com/MooreThreads/torch_musa)
 * [diffusers](https://github.com/huggingface/diffusers)
+* [Paddle](https://github.com/PaddlePaddle/Paddle)
+* [Paddle-docs](https://github.com/PaddlePaddle/docs)
+* [bert](https://github.com/google-research/bert)
+* [MiniMax-integrations](https://github.com/MiniMax-AI/awesome-minimax-integrations)
 
 ## algorithm
 * [flash-attention](https://github.com/Dao-AILab/flash-attention)

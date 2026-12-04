@@ -60,6 +60,7 @@
 
 # firewall
 * [bpf-iptables](https://github.com/mbertrone/bpf-iptables)
+* [deskflow](https://github.com/deskflow/deskflow)
 
 # 5G
 * [awesome-5g](https://github.com/calee0219/awesome-5g)
@@ -80,6 +81,7 @@
 
 # DNS
 * [unbound](https://github.com/NLnetLabs/unbound)
+* [cc-connect](https://github.com/chenhg5/cc-connect)
 * [coredns](https://github.com/coredns/coredns)
 * [coredns.io](https://github.com/coredns/coredns.io)
 * [coredns-unbound](https://github.com/coredns/unbound)
