@@ -3,6 +3,7 @@
 * [Awesome-LLMs-on-device](https://github.com/NexaAI/Awesome-LLMs-on-device)
 * [Strata](https://github.com/Niko1221/Strata)
 * [FreeToken](https://github.com/FlashML-org/FreeToken)
+* [openset-llm](https://github.com/opensetlabs/openset-llm)
 * [magnitude](https://github.com/magnitudedev/magnitude)
 
 ### rust
