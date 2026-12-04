@@ -79,6 +79,9 @@
 * [Llama3-Chinese-Chat](https://github.com/Shenzhi-Wang/Llama3-Chinese-Chat)
 * [Qwen3](https://github.com/QwenLM/Qwen3)
 * [MiMo-V2-Flash](https://github.com/XiaomiMiMo/MiMo-V2-Flash)
+* [MiniMax-M2.5](https://github.com/MiniMax-AI/MiniMax-M2.5)
+* [Ornith-1](https://github.com/ornith-ai/Ornith-1)
+* [LongCat-Next](https://github.com/meituan-longcat/LongCat-Next)
 
 ## vision
 * [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL)
@@ -90,6 +93,8 @@
 * [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V)
 * [GLM-V](https://github.com/zai-org/GLM-V)
 * [InternVL](https://github.com/OpenGVLab/InternVL)
+* [InternVL-U](https://github.com/OpenGVLab/InternVL-U)
+* [VLX-Seek](https://github.com/om-ai-lab/VLX-Seek)
 * [CogVLM2](https://github.com/THUDM/CogVLM2)
 * [MGM](https://github.com/dvlab-research/MGM)
 * [XVERSE-V-13b](https://github.com/xverse-ai/XVERSE-V-13b)
@@ -117,6 +122,8 @@
 * [TeleSpeech-ASR](https://github.com/Tele-AI/TeleSpeech-ASR)
 * [VoxCPM](https://github.com/OpenBMB/VoxCPM)
 * [mini-omni](https://github.com/gpt-omni/mini-omni)
+* [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech)
+* [SpeechT5](https://github.com/microsoft/SpeechT5)
 
 ## text to image
 * [LongCat-Image](https://github.com/meituan-longcat/LongCat-Image)
@@ -136,6 +143,7 @@
 * [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model)
 * [NitroGen](https://github.com/MineDojo/NitroGen)
 * [lingbot-vla](https://github.com/Robbyant/lingbot-vla)
+* [MiMo-Embodied](https://github.com/XiaomiMiMo/MiMo-Embodied)
 * [le-wm](https://github.com/lucas-maes/le-wm)
 * [HY-Embodied](https://github.com/Tencent-Hunyuan/HY-Embodied)
 * [agibot_x1_infer](https://github.com/AgibotTech/agibot_x1_infer)
@@ -174,6 +182,7 @@
 * [pytorch](https://github.com/pytorch/pytorch)
 * [tensorrt-llm](https://github.com/NVIDIA/TensorRT-LLM)
 * [ggml](https://github.com/ggml-org/ggml)
+* [candle](https://github.com/huggingface/candle)
 * [diffusers](https://github.com/huggingface/diffusers)
 
 ## algorithm
@@ -188,6 +197,7 @@
 * [Engram](https://github.com/deepseek-ai/Engram)
 * [EasySteer](https://github.com/ZJU-REAL/EasySteer)
 * [OpenMythos](https://github.com/kyegomez/OpenMythos)
+* [Attention-Residuals](https://github.com/MoonshotAI/Attention-Residuals)
 
 ## reinforcement learning
 * [tianshou](https://github.com/thu-ml/tianshou)
