@@ -71,6 +71,7 @@
 * [RapidOCR](https://github.com/RapidAI/RapidOCR)
 * [marker](https://github.com/datalab-to/marker)
 * [chandra](https://github.com/datalab-to/chandra)
+* [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)
 * [llm_aided_ocr](https://github.com/Dicklesworthstone/llm_aided_ocr)
 
 # face
@@ -87,3 +88,6 @@
 * [OpenChatKit](https://github.com/togethercomputer/OpenChatKit)
 * [PaddleClas](https://github.com/PaddlePaddle/PaddleClas)
 * [muavic](https://github.com/facebookresearch/muavic)
+* [CL-bench](https://github.com/Tencent-Hunyuan/CL-bench)
+* [chain-of-thought-hub](https://github.com/FranxYao/chain-of-thought-hub)
+* [DeepTutor](https://github.com/HKUDS/DeepTutor)

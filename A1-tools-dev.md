@@ -130,6 +130,7 @@
 * [conda](https://github.com/conda/conda)
 * [mamba](https://github.com/mamba-org/mamba)
 * [spack](https://github.com/spack/spack)
+* [asdf-plugins](https://github.com/asdf-vm/asdf-plugins)
 
 # tui framework
 * [textual](https://github.com/Textualize/textual)
@@ -150,3 +151,12 @@
 # tree-sitter
 * [tree-sitter-zsh](https://github.com/tree-sitter-grammars/tree-sitter-zsh)
 * [tree-sitter-xpath](https://github.com/eyelidlessness/tree-sitter-xpath)
+
+# static analysis
+* [cppcheck](https://github.com/cppcheck-opensource/cppcheck)
+
+# speech
+* [dabri](https://github.com/AshBuk/dabri)
+
+# audio
+* [textbeat](https://github.com/flipcoder/textbeat)

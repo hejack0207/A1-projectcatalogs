@@ -75,9 +75,15 @@
 * [forma:rs](https://github.com/wrong-nebula/forma)
 * [PyMCPAutoGUI](https://github.com/kitfactory/PyMCPAutoGUI)
 * [HermesOffice](https://github.com/criptogus/HermesOffice)
+* [AgentPilot](https://github.com/HKUDS/AgentPilot)
+* [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+* [AI-Coding-Crash-Course](https://github.com/ai-hero-dev/ai-coding-crash-course)
+* [thinkrail](https://github.com/JetBrains/thinkrail)
+* [gbrain](https://github.com/garrytan/gbrain)
 
 ### docs
 * [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server)
+* [beads](https://github.com/gastownhall/beads)
 
 # reverse engineering
 ## ghidra

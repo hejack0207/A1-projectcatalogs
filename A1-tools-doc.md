@@ -12,6 +12,9 @@
 
 # doc converter
 * [pandoc:hs](https://github.com/jgm/pandoc)
+* [firecrawl-anydoc](https://github.com/firecrawl/anydoc)
+* [DocxFactory](https://github.com/DocxFactory/DocxFactory)
+* [poppler](https://github.com/danigm/poppler)
 
 # doc format
 ## mobile
@@ -69,6 +72,7 @@
 ### html
 * [html2md:go](https://github.com/suntong/html2md)
 * [turndown:js](https://github.com/mixmark-io/turndown)
+* [alloydocs](https://github.com/hwayne/alloydocs)
 --------------------
 * [man2html](https://github.com/hamano/man2html)
 * [man2html:py](https://github.com/Phil9l/man2html)

@@ -44,4 +44,6 @@
 * [sandlock:rs](https://github.com/multikernel/sandlock)
 * [async-sys-module:c](https://github.com/spwilson2/async-sys-module)
 * [process-stat:c](https://github.com/sinainnet/process-stat)
+* [shared_futex](https://github.com/ssteinberg/shared_futex)
+* [skinny-mutex](https://github.com/dpw/skinny-mutex)
 

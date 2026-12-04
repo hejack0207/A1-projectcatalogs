@@ -122,6 +122,8 @@
 * [SenseVoice](https://github.com/FunAudioLLM/SenseVoice)
 * [TeleSpeech-ASR](https://github.com/Tele-AI/TeleSpeech-ASR)
 * [VoxCPM](https://github.com/OpenBMB/VoxCPM)
+* [Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio)
+* [GLM-4-Voice](https://github.com/zai-org/GLM-4-Voice)
 * [mini-omni](https://github.com/gpt-omni/mini-omni)
 * [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech)
 * [SpeechT5](https://github.com/microsoft/SpeechT5)
@@ -156,6 +158,13 @@
 * [genie_sim](https://github.com/AgibotTech/genie_sim)
 * [WorldArena](https://github.com/tsinghua-fib-lab/WorldArena)
 * [RoboTracer](https://github.com/Zhoues/RoboTracer)
+* [ViTacFormer](https://github.com/RoboVerseOrg/ViTacFormer)
+* [UniPixel](https://github.com/PolyU-ChenLab/UniPixel)
+* [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM)
+* [UI-TARS](https://github.com/bytedance/UI-TARS)
+* [AgentPilot](https://github.com/HKUDS/AgentPilot)
+* [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+* [jiuwenswarm](https://github.com/openJiuwen-ai/jiuwenswarm)
 
 ## autodrive
 * [alpasim](https://github.com/NVlabs/alpasim)
