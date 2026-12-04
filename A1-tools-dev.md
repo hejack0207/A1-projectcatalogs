@@ -142,6 +142,11 @@
 * [shirudo](https://github.com/shirudo-dev/shirudo)
 * [protoscope:go](https://github.com/protocolbuffers/protoscope)
 
+# web framework
+* [fresh:ts](https://github.com/freshframework/fresh)
+* [fasthtml](https://github.com/AnswerDotAI/fasthtml)
+* [svelte](https://github.com/sveltejs/svelte)
+
 # tree-sitter
 * [tree-sitter-zsh](https://github.com/tree-sitter-grammars/tree-sitter-zsh)
 * [tree-sitter-xpath](https://github.com/eyelidlessness/tree-sitter-xpath)
