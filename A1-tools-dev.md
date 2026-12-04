@@ -136,6 +136,11 @@
 
 # network tool
 * [mitmproxy](https://github.com/mitmproxy/mitmproxy)
+* [oryx:rs](https://github.com/pythops/oryx)
+* [packetdrill](https://github.com/google/packetdrill)
+* [level-ip](https://github.com/saminiir/level-ip)
+* [shirudo](https://github.com/shirudo-dev/shirudo)
+* [protoscope:go](https://github.com/protocolbuffers/protoscope)
 
 # tree-sitter
 * [tree-sitter-zsh](https://github.com/tree-sitter-grammars/tree-sitter-zsh)

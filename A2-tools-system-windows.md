@@ -13,6 +13,7 @@
 * [WindTerm](https://github.com/kingToolbox/WindTerm)
 * [FLTerm](https://github.com/yongchaofan/FLTerm)
 * [rmux:rs](https://github.com/Helvesec/rmux)
+* [nyaterm:rs](https://github.com/nyakang/nyaterm)
 
 # msys2
 * [msys2.github.io](https://github.com/msys2/msys2.github.io)
