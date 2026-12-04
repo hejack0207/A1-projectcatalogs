@@ -87,25 +87,11 @@
 * [gnatstudio](https://github.com/AdaCore/gnatstudio)
 * [alire](https://github.com/alire-project/alire)
 
-## c
-* [gprolog:c](https://github.com/didoudiaz/gprolog)
-
-## go
-* [golog:go](https://github.com/mndrix/golog)
-
-## haskell
-* [prolog:hs](https://github.com/Erdwolf/prolog)
-
-## javascript/typescript
-* [tsrs](https://github.com/oxc-project/tsrs)
-* [bun](https://github.com/oven-sh/bun)
-* [deno-docs](https://github.com/denoland/docs)
-* [napi-rs](https://github.com/napi-rs/napi-rs)
-
 ## prolog
 * [swipl](https://github.com/SWI-Prolog/swipl)
 * [gprolog:c](https://github.com/didoudiaz/gprolog)
 * [golog:go](https://github.com/mndrix/golog)
+* [prolog:hs](https://github.com/Erdwolf/prolog)
 * [scryer-prolog:rs](https://github.com/mthom/scryer-prolog)
 
 ## python
@@ -119,6 +105,12 @@
 * [chalk:rs](https://github.com/rust-lang/chalk)
 * [scryer-prolog:rs](https://github.com/mthom/scryer-prolog)
 * [pyo3](https://github.com/PyO3/pyo3)
+* [napi-rs](https://github.com/napi-rs/napi-rs)
+
+## javascript/typescript
+* [tsrs](https://github.com/oxc-project/tsrs)
+* [bun](https://github.com/oven-sh/bun)
+* [deno-docs](https://github.com/denoland/docs)
 * [napi-rs](https://github.com/napi-rs/napi-rs)
 
 ## webassembly
