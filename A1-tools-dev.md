@@ -82,38 +82,52 @@
 * [dwarf_dumper](https://github.com/DimitriFourny/dwarf_dumper)
 
 # language
-## impl
-* [swipl](https://github.com/SWI-Prolog/swipl)
-* [modular](https://github.com/modular/modular)
-* [tsrs](https://github.com/oxc-project/tsrs)
-* [d2](https://github.com/d2lang/d2)
-* [scade-apitools](https://github.com/ansys/scade-apitools)
-* [gprolog:c](https://github.com/didoudiaz/gprolog)
-* [prolog:hs](https://github.com/Erdwolf/prolog)
-* [golog:go](https://github.com/mndrix/golog)
-* [scryer-prolog:rs](https://github.com/mthom/scryer-prolog)
-* [chalk:rs](https://github.com/rust-lang/chalk)
-
 ## ada
 * [gnat-llvm](https://github.com/AdaCore/gnat-llvm)
 * [gnatstudio](https://github.com/AdaCore/gnatstudio)
 * [alire](https://github.com/alire-project/alire)
 
-## interop
-* [pyo3](https://github.com/PyO3/pyo3)
-* [napi-rs](https://github.com/napi-rs/napi-rs)
-* [jpype](https://github.com/jpype-project/jpype)
+## c
+* [gprolog:c](https://github.com/didoudiaz/gprolog)
 
-## runtime
-* [pyscript](https://github.com/pyscript/pyscript)
-* [unkernel](https://github.com/pithings/unkernel)
+## go
+* [golog:go](https://github.com/mndrix/golog)
+
+## haskell
+* [prolog:hs](https://github.com/Erdwolf/prolog)
+
+## javascript/typescript
+* [tsrs](https://github.com/oxc-project/tsrs)
 * [bun](https://github.com/oven-sh/bun)
 * [deno-docs](https://github.com/denoland/docs)
+* [napi-rs](https://github.com/napi-rs/napi-rs)
 
-## wasm
+## prolog
+* [swipl](https://github.com/SWI-Prolog/swipl)
+* [gprolog:c](https://github.com/didoudiaz/gprolog)
+* [golog:go](https://github.com/mndrix/golog)
+* [scryer-prolog:rs](https://github.com/mthom/scryer-prolog)
+
+## python
+* [pyscript](https://github.com/pyscript/pyscript)
+* [pyo3](https://github.com/PyO3/pyo3)
+* [jpype](https://github.com/jpype-project/jpype)
+
+## rust
+* [modular](https://github.com/modular/modular)
+* [tsrs](https://github.com/oxc-project/tsrs)
+* [chalk:rs](https://github.com/rust-lang/chalk)
+* [scryer-prolog:rs](https://github.com/mthom/scryer-prolog)
+* [pyo3](https://github.com/PyO3/pyo3)
+* [napi-rs](https://github.com/napi-rs/napi-rs)
+
+## webassembly
 * [dioxus](https://github.com/DioxusLabs/dioxus)
 * [yew](https://github.com/yewstack/yew)
 * [leptos](https://github.com/leptos-rs/leptos)
+
+## dsl
+* [d2](https://github.com/d2lang/d2)
 
 # language server
 * [language-server-protocol](https://github.com/microsoft/language-server-protocol)
