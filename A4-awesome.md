@@ -57,3 +57,16 @@
 
 # gel
 * [awesome-gel](https://github.com/geldata/awesome-gel)
+
+# ai & llm
+* [LLMSurvey](https://github.com/RUCAIBox/LLMSurvey)
+* [AGI-survey](https://github.com/ulab-uiuc/AGI-survey)
+* [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM)
+* [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt)
+* [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence)
+* [awesome-transformers](https://github.com/abacaj/awesome-transformers)
+* [Treasure-of-Transformers](https://github.com/ashishpatel26/Treasure-of-Transformers)
+* [awesome-paxos](https://github.com/linearregression/awesome-paxos)
+* [awesome-raft](https://github.com/cizixs/awesome-raft)
+* [awesome-consensus](https://github.com/dgryski/awesome-consensus)
+* [awesome-decision-tree-papers](https://github.com/benedekrozemberczki/awesome-decision-tree-papers)

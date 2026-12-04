@@ -223,6 +223,21 @@
 * [OpenMythos](https://github.com/kyegomez/OpenMythos)
 * [Attention-Residuals](https://github.com/MoonshotAI/Attention-Residuals)
 
+# from scratch
+* [llama3-from-scratch](https://github.com/naklecha/llama3-from-scratch)
+* [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)
+* [Nano-vLLM](https://github.com/GeeeekExplorer/Nano-vLLM)
+
+# transformers
+* [awesome-transformers](https://github.com/abacaj/awesome-transformers)
+* [Treasure-of-Transformers](https://github.com/ashishpatel26/Treasure-of-Transformers)
+
+# orgs (reference)
+* [unslothai](https://github.com/unslothai)
+* [nvlabs](https://github.com/NVlabs)
+* [nvidia-cosmos](https://github.com/nvidia-cosmos)
+* [agibottech](https://github.com/AgibotTech)
+
 ## reinforcement learning
 * [tianshou](https://github.com/thu-ml/tianshou)
 * [openevolve](https://github.com/algorithmicsuperintelligence/openevolve)
