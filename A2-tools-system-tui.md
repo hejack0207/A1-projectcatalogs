@@ -39,6 +39,12 @@
 * [browsh:js](https://github.com/browsh-org/browsh)
 * [thirtyfour:rs](https://github.com/stevepryde/thirtyfour)
 * [rust-headless-chrome:rs](https://github.com/atroche/rust-headless-chrome)
+* [moli:rs](https://github.com/lexmount/moli)
+* [fantoccini:rs](https://github.com/jonhoo/fantoccini)
+* [obscura:rs](https://github.com/h4ckf0r0day/obscura)
+* [ego-lite:js](https://github.com/citrolabs/ego-lite)
+* [agent-browser:rs](https://github.com/vercel-labs/agent-browser)
+* [chromium-latest-linux:sh](https://github.com/scheib/chromium-latest-linux)
 
 ## doc viewer
 * [termpdf.py](https://github.com/dsanson/termpdf.py)
