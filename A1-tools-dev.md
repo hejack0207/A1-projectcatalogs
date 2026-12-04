@@ -87,6 +87,7 @@
 * [modular](https://github.com/modular/modular)
 * [tsrs](https://github.com/oxc-project/tsrs)
 * [d2](https://github.com/d2lang/d2)
+* [scade-apitools](https://github.com/ansys/scade-apitools)
 
 ## interop
 * [pyo3](https://github.com/PyO3/pyo3)

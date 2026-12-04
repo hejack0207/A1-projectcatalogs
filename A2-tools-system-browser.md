@@ -36,3 +36,5 @@
 * [selenium-wire:py](https://github.com/wkeeling/selenium-wire)
 * [selenium-python:py](https://github.com/baijum/selenium-python)
 * [geckodriver](https://github.com/mozilla/geckodriver)
+* [getting-started-with-cdp](https://github.com/aslushnikov/getting-started-with-cdp)
+* [devtools-protocol](https://github.com/ChromeDevTools/devtools-protocol)
