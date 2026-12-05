@@ -4,6 +4,14 @@
 * [openspec](https://github.com/Fission-AI/OpenSpec)
 * [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)
 * [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+* [agents:wshobson](https://github.com/wshobson/agents)
+* [agent-skills](https://github.com/addyosmani/agent-skills)
+* [claw-esp-expert](https://github.com/MoveCall/claw-esp-expert)
+* [archify](https://github.com/tt-a1i/archify)
+* [erd-designer](https://github.com/kajitiluna/erd-designer)
+* [diagram-design](https://github.com/cathrynlavery/diagram-design)
+* [graphify](https://github.com/Graphify-Labs/graphify)
+* [planning-with-files](https://github.com/OthmanAdi/planning-with-files)
 
 # coding
 * [claw-code](https://github.com/ultraworkers/claw-code)
@@ -27,6 +35,7 @@
 * [claude-mem](https://github.com/thedotmack/claude-mem)
 * [CodeGen](https://github.com/facebookresearch/CodeGen)
 * [TransCoder](https://github.com/facebookresearch/TransCoder)
+* [rust-anything](https://github.com/erkamyaman/rust-anything)
 
 # mcp
 * [mcp docs](https://github.com/modelcontextprotocol/docs)
@@ -80,6 +89,7 @@
 * [AI-Coding-Crash-Course](https://github.com/ai-hero-dev/ai-coding-crash-course)
 * [thinkrail](https://github.com/JetBrains/thinkrail)
 * [gbrain](https://github.com/garrytan/gbrain)
+* [HotkeylessAHK-mcp-skill](https://github.com/tim0-12432/HotkeylessAHK-mcp-skill)
 
 ### docs
 * [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server)
@@ -93,11 +103,14 @@
 * [GhidraMCP](https://github.com/LaurieWired/GhidraMCP)
 * [awesome-ghidra](https://github.com/AllsafeCyberSecurity/awesome-ghidra)
 * [pyghidra-mcp](https://github.com/clearbluejar/pyghidra-mcp)
+* [ghidrasql-skills](https://github.com/0xeb/ghidrasql-skills)
+* [ghidra-rpc](https://github.com/cellebrite-labs/ghidra-rpc)
 
 ## rizin
 * [rizin](https://github.com/rizinorg/rizin)
 * [cutter](https://github.com/rizinorg/cutter)
 * [radare2-mcp](https://github.com/radareorg/radare2-mcp)
+* [radare2-skills](https://github.com/radareorg/radare2-skills)
 
 ## agent
 * [Integuru](https://github.com/Integuru-AI/Integuru)
@@ -108,3 +121,5 @@
 ## tool
 * [LLM4Decompile](https://github.com/albertan017/LLM4Decompile)
 * [hexcurse](https://github.com/LonnyGomes/hexcurse)
+* [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
+* [OperitSkillMarket](https://github.com/AAswordman/OperitSkillMarket)
