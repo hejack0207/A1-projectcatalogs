@@ -40,7 +40,6 @@
 * [mcp-server-alloy](https://github.com/awwaiid/mcp-server-alloy)
 * [alloydocs](https://github.com/hwayne/alloydocs)
 * [futex-tla](https://github.com/lorin/futex-tla)
-* [alire](https://github.com/alire-project/alire)
 * [llm-re-assistant](https://github.com/llm-based-RE-Assistant/llm-re-assistant)
 
 # ui-design
