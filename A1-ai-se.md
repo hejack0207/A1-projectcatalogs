@@ -76,20 +76,32 @@
 * [MiniMax-Coding-Plan-MCP](https://github.com/MiniMax-AI/MiniMax-Coding-Plan-MCP)
 
 ### tools
-* [litellm](https://github.com/BerriAI/litellm)
+
+#### agent
+* [AgentPilot](https://github.com/HKUDS/AgentPilot)
+* [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+* [thinkrail](https://github.com/JetBrains/thinkrail)
+* [gbrain](https://github.com/garrytan/gbrain)
+
+#### desktop
 * [i3wm-mcp](https://github.com/caninja/i3wm-mcp)
+* [PyMCPAutoGUI](https://github.com/kitfactory/PyMCPAutoGUI)
+* [HotkeylessAHK-mcp-skill](https://github.com/tim0-12432/HotkeylessAHK-mcp-skill)
+* [HermesOffice](https://github.com/criptogus/HermesOffice)
+
+#### device
 * [droidmind](https://github.com/hyperb1iss/droidmind)
 * [apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server)
 * [esp-mcp](https://github.com/horw/esp-mcp)
-* [forma:rs](https://github.com/wrong-nebula/forma)
-* [PyMCPAutoGUI](https://github.com/kitfactory/PyMCPAutoGUI)
-* [HermesOffice](https://github.com/criptogus/HermesOffice)
-* [AgentPilot](https://github.com/HKUDS/AgentPilot)
-* [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+
+#### infra
+* [litellm](https://github.com/BerriAI/litellm)
+
+#### 3d
+* [sculta](https://github.com/wrong-nebula/sculta)
+
+#### learn
 * [AI-Coding-Crash-Course](https://github.com/ai-hero-dev/ai-coding-crash-course)
-* [thinkrail](https://github.com/JetBrains/thinkrail)
-* [gbrain](https://github.com/garrytan/gbrain)
-* [HotkeylessAHK-mcp-skill](https://github.com/tim0-12432/HotkeylessAHK-mcp-skill)
 
 ### docs
 * [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server)
