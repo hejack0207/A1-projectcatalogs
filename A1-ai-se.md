@@ -97,9 +97,6 @@
 #### infra
 * [litellm](https://github.com/BerriAI/litellm)
 
-#### 3d
-* [sculta](https://github.com/wrong-nebula/sculta)
-
 #### learn
 * [AI-Coding-Crash-Course](https://github.com/ai-hero-dev/ai-coding-crash-course)
 

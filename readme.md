@@ -68,6 +68,7 @@
 * [Matrix-3D](https://github.com/SkyworkAI/Matrix-3D)
 * [img2threejs](https://github.com/img2threejs/img2threejs)
 * [spark](https://github.com/sparkjsdev/spark)
+* [sculta](https://github.com/wrong-nebula/sculta)
 * [cubic](https://github.com/hejack0207/cubic)
 
 
